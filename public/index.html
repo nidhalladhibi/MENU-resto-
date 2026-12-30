@@ -452,6 +452,7 @@
     font-size:0.85rem;
   }
   footer .marker{ color:var(--mustard); font-size:1.1rem; }
+  footer .credit{ display:block; margin-top:6px; font-size:0.75rem; }
 </style>
 </head>
 <body>
@@ -497,6 +498,8 @@
       <div class="menu-tabs">
         <button class="menu-tab active" data-tab="dejeuners">Petits-déjeuners</button>
         <button class="menu-tab" data-tab="crepes">Crêpes, Gaufres &amp; Pancakes</button>
+        <button class="menu-tab" data-tab="pizzas">Pizzas</button>
+        <button class="menu-tab" data-tab="sandwichs">Sandwichs, Burgers &amp; Paninis</button>
         <button class="menu-tab" data-tab="chaudes">Boissons Chaudes</button>
         <button class="menu-tab" data-tab="thes">Thés &amp; Soft</button>
         <button class="menu-tab" data-tab="jus">Jus, Cocktails &amp; Mojitos</button>
@@ -559,6 +562,67 @@
             <div class="menu-item"><div><span class="name">Pancake Nutella Banane</span></div><div class="leader"></div><div class="price">9 DT</div></div>
             <div class="menu-item"><div><span class="name">Pancake Nutella Fruits secs</span></div><div class="leader"></div><div class="price">10 DT</div></div>
             <div class="menu-item"><div><span class="name">Pancake The Good</span></div><div class="leader"></div><div class="price">12 DT</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pizzas -->
+      <div class="menu-panel" id="panel-pizzas">
+        <div class="menu-sub">
+          <div class="menu-list">
+            <div class="menu-item"><div><span class="name">Pizza Marguerita</span><span class="desc">Sauce tomate, mozzarella, basilic frais</span></div><div class="leader"></div><div class="price">9 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Mexico</span><span class="desc">Sauce tomate, mozzarella, viande hachée, olive, oignon, basilic frais</span></div><div class="leader"></div><div class="price">13 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Regina</span><span class="desc">Sauce tomate, mozzarella, champignon, jambon</span></div><div class="leader"></div><div class="price">10 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Norvégienne</span><span class="desc">Sauce tomate, mozzarella, parmegiano, saumon fumé, aneth</span></div><div class="leader"></div><div class="price">17 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Neptune</span><span class="desc">Sauce tomate, mozzarella, thon, olive, basilic frais</span></div><div class="leader"></div><div class="price">12 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Orientale</span><span class="desc">Sauce tomate, mozzarella, piment fort, œuf, merguez</span></div><div class="leader"></div><div class="price">17 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Végétarienne</span><span class="desc">Sauce tomate, mozzarella, légumes grillés, champignons</span></div><div class="leader"></div><div class="price">11 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Parisienne</span><span class="desc">Sauce tomate, mozzarella, poulet pané, champignon frais, oignon, basilic frais</span></div><div class="leader"></div><div class="price">16 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Quatre Saisons</span><span class="desc">Sauce tomate, mozzarella, jambon, oignon, courgette, aubergine, champignon, artichaut, thon</span></div><div class="leader"></div><div class="price">14 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Fruits de Mer</span><span class="desc">Sauce tomate, mozzarella, parmegiano, cocktail fruits de mer</span></div><div class="leader"></div><div class="price">19 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza 4 Fromages</span><span class="desc">Sauce tomate ou sauce blanche, 4 assortiments de fromage</span></div><div class="leader"></div><div class="price">17 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza Kids</span><span class="desc">Au choix</span></div><div class="leader"></div><div class="price">12 DT</div></div>
+            <div class="menu-item"><div><span class="name">Pizza The Good (double pâte)</span><span class="desc">Sauce tomate, mozzarella, parmigiano, fruits de mer, saumon fumé, thon, champignon, légumes grillés</span></div><div class="leader"></div><div class="price">20 DT</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sandwichs, Burgers, Paninis -->
+      <div class="menu-panel" id="panel-sandwichs">
+        <div class="menu-sub">
+          <h3>Paninis</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div><span class="name">Panini Fromage</span></div><div class="leader"></div><div class="price">5 DT</div></div>
+            <div class="menu-item"><div><span class="name">Panini Thon</span></div><div class="leader"></div><div class="price">6 DT</div></div>
+            <div class="menu-item"><div><span class="name">Panini Jambon</span></div><div class="leader"></div><div class="price">6.5 DT</div></div>
+            <div class="menu-item"><div><span class="name">Panini Viande Hachée</span></div><div class="leader"></div><div class="price">7 DT</div></div>
+            <div class="menu-item"><div><span class="name">Panini Poulet</span></div><div class="leader"></div><div class="price">7 DT</div></div>
+            <div class="menu-item"><div><span class="name">Panini Saumon</span></div><div class="leader"></div><div class="price">10 DT</div></div>
+          </div>
+        </div>
+        <div class="menu-sub">
+          <h3>Burgers</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div><span class="name">Chicken Burger</span><span class="desc">Poulet pané, salade verte, tomate fraîche, fromage, rondelle d'oignon</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Cheese Burger</span><span class="desc">Steak haché maison, fromage, salade verte, tomate fraîche, rondelle d'oignon, cornichon</span></div><div class="leader"></div><div class="price">10 DT</div></div>
+            <div class="menu-item"><div><span class="name">The Good Burger</span><span class="desc">Steak haché maison double, fromage, salade verte, tomate fraîche, oignon caramélisé</span></div><div class="leader"></div><div class="price">13 DT</div></div>
+          </div>
+        </div>
+        <div class="menu-sub">
+          <h3>Sandwichs</h3>
+          <div class="menu-list">
+            <div class="menu-item"><div><span class="name">Makloub Escalope</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Makloub Jambon</span></div><div class="leader"></div><div class="price">7.5 DT</div></div>
+            <div class="menu-item"><div><span class="name">Makloub Thon</span></div><div class="leader"></div><div class="price">7.5 DT</div></div>
+            <div class="menu-item"><div><span class="name">Makloub Mexicain</span><span class="desc">Viande hachée</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Tacos Poulet</span><span class="desc">Sauce fromage, sauce barbecue, légumes</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Tacos Cordon Bleu</span><span class="desc">Sauce fromage, sauce barbecue, légumes</span></div><div class="leader"></div><div class="price">9 DT</div></div>
+            <div class="menu-item"><div><span class="name">Tacos Poulet Pané</span><span class="desc">Sauce fromage, sauce barbecue, légumes</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Tacos Mexicain</span><span class="desc">Viande hachée, sauce fromage, sauce barbecue, légumes sautés</span></div><div class="leader"></div><div class="price">9 DT</div></div>
+            <div class="menu-item"><div><span class="name">Libanais Escalope</span><span class="desc">Poulet, salade méchouia, sauce à l'ail</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Libanais Chawarma</span><span class="desc">Chawarma, salade méchouia, sauce à l'ail</span></div><div class="leader"></div><div class="price">8 DT</div></div>
+            <div class="menu-item"><div><span class="name">Corné</span><span class="desc">Poulet, jambon, fromage, laitue, tomate, oignon, sauce tartare</span></div><div class="leader"></div><div class="price">9 DT</div></div>
+            <div class="menu-item"><div><span class="name">Baguette Farcie</span></div><div class="leader"></div><div class="price">12 DT</div></div>
           </div>
         </div>
       </div>
@@ -765,6 +829,14 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-7.1 7-12a7 7 0 1 0-14 0c0 4.9 7 12 7 12Z" stroke="#1a1a1a" stroke-width="1.8"/><circle cx="12" cy="9" r="2.3" stroke="#1a1a1a" stroke-width="1.8"/></svg>
             Voir sur Google Maps
           </a>
+          <a href="https://www.instagram.com/the_good_coffee__/" target="_blank" rel="noopener" class="ig-follow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="5" stroke="#1a1a1a" stroke-width="1.8"/>
+              <circle cx="12" cy="12" r="4" stroke="#1a1a1a" stroke-width="1.8"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="#1a1a1a"/>
+            </svg>
+            Suivez-nous sur Instagram
+          </a>
         </div>
       </div>
     </div>
@@ -774,6 +846,7 @@
 <footer>
   <div class="wrap">
     <span class="marker">The Good</span> — Café, Brunch &amp; Chicha
+    <span class="credit">Created by GeminiStore</span>
   </div>
 </footer>
 
